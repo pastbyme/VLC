@@ -1,0 +1,352 @@
+[Frame 60]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在行走。
+
+[Frame 1800]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在行走并举起右手。
+
+[Frame 2460]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在弯腰。
+
+[Frame 2640]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在站立。
+
+[Frame 5640]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在行走。
+
+[Frame 5760]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在弯腰。
+
+[Frame 6480]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在站立并双手高举。
+
+[Frame 7920]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在弯腰。
+
+[Frame 7980]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在弯腰。
+
+[Frame 9900]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在举手。
+
+[Frame 11100]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在站立并做出双手比划的手势。
+
+[Frame 11340]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正站立着，双手向前伸展。
+
+[Frame 11640]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在站立并双手高举。
+
+[Frame 840]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在举手。
+
+[Frame 900]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在举起双手，可能是在庆祝或表达某种情绪。
+
+[Frame 1020]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在弯腰。
+
+[Frame 1260]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在站立。
+
+[Frame 1500]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在用拐杖辅助行走。
+
+[Frame 2040]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在弯腰。
+
+[Frame 2220]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在行走。
+
+[Frame 2640]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在行走。
+
+[Frame 3120]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在行走。
+
+[Frame 4620]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在行走。
+
+[Frame 4800]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在弯腰。
+
+[Frame 4920]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在弯腰。
+
+[Frame 6780]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在行走。
+
+[Frame 7800]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在行走。
+
+[Frame 8100]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在站立并举起右手。
+
+[Frame 8400]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在弯腰。
+
+[Frame 9000]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在行走。
+
+[Frame 9720]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在站立并做出双手比划的动作。
+
+[Frame 10080]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在举手。
+
+[Frame 10260]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在行走。
+
+[Frame 10320]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在行走。
+
+[Frame 10980]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在行走。
+
+[Frame 900]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在站立并双手举起。
+
+[Frame 2760]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在弯腰。
+
+[Frame 3600]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在举起双手，做出一个胜利手势。
+
+[Frame 4080]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在弯腰。
+
+[Frame 4380]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正双手交叉在胸前，似乎在思考或准备做某事。
+
+[Frame 4440]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在行走。
+
+[Frame 4860]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在弯腰。
+
+[Frame 5580]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在行走。
+
+[Frame 6180]
+system
+You are a helpful assistant.
+user
+用一句话描述人物动作：站立、行走、举手、握手、坐下、弯腰
+assistant
+人物正在行走。
+
